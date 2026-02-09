@@ -1,0 +1,148 @@
+====================================================================
+  CLEAN FILE STRUCTURE - FILES YOU NEED
+====================================================================
+
+For your production website, copy ONLY these files:
+
+📂 Root Directory:
+  ✅ index.html
+  ✅ health.html
+
+📂 css/ folder:
+  ✅ css/style.css
+  ✅ css/home.css
+  ✅ css/health.css
+
+📄 Optional (documentation):
+  ℹ️ README.md
+  ℹ️ DEPLOYMENT.md
+
+
+====================================================================
+  YOUR CLEAN FOLDER STRUCTURE
+====================================================================
+
+pet-breeders-website/
+│
+├── index.html              ← Homepage
+├── health.html             ← Health page
+│
+└── css/                    ← CSS folder
+    ├── style.css           ← Common styles (header, footer, buttons)
+    ├── home.css            ← Homepage specific styles
+    └── health.css          ← Health page specific styles
+
+
+====================================================================
+  FILES TO DELETE / IGNORE
+====================================================================
+
+These are old development files - NOT NEEDED for deployment:
+
+❌ node_modules/           (React dependencies - delete)
+❌ src/                    (React source code - delete)
+❌ package.json            (Node config - delete)
+❌ pnpm-lock.yaml          (Lock file - delete)
+❌ vite.config.ts          (Build tool - delete)
+❌ postcss.config.mjs      (CSS processor - delete)
+❌ guidelines/             (Dev docs - delete)
+❌ ATTRIBUTIONS.md         (Internal - delete)
+❌ .gitignore              (Git file - optional)
+
+
+====================================================================
+  HOW TO CREATE CLEAN DEPLOYMENT
+====================================================================
+
+OPTION 1: Manual Copy
+  1. Create new folder: "pet-breeders-website"
+  2. Copy these files from your project:
+     - index.html
+     - health.html
+  3. Create "css" folder inside
+  4. Copy these files to css/ folder:
+     - style.css
+     - home.css
+     - health.css
+  5. Done! Your clean website is ready.
+
+OPTION 2: Command Line (if in project root)
+  # Create clean folder
+  mkdir ../pet-breeders-website-clean
+  
+  # Copy HTML files
+  cp index.html ../pet-breeders-website-clean/
+  cp health.html ../pet-breeders-website-clean/
+  
+  # Copy CSS folder
+  cp -r css ../pet-breeders-website-clean/
+  
+  # Your clean site is ready!
+  cd ../pet-breeders-website-clean
+
+
+====================================================================
+  VERIFICATION CHECKLIST
+====================================================================
+
+Before deploying, verify:
+  ☐ Only 2 HTML files in root
+  ☐ Only 3 CSS files in css/ folder
+  ☐ No node_modules folder
+  ☐ No src folder
+  ☐ No package.json or config files
+  ☐ Can open index.html directly in browser
+  ☐ Navigation between pages works
+  ☐ All styles are applied
+  ☐ All images load (Unsplash CDN)
+
+
+====================================================================
+  TOTAL FILE SIZE
+====================================================================
+
+  index.html:     ~18 KB
+  health.html:    ~16 KB
+  css/style.css:  ~8 KB
+  css/home.css:   ~4 KB
+  css/health.css: ~4 KB
+  ─────────────────────
+  TOTAL:          ~50 KB
+
+Super lightweight and fast!
+
+
+====================================================================
+  QUICK TEST
+====================================================================
+
+To test your clean deployment:
+
+  1. Navigate to your clean folder
+  2. Open index.html in a browser (double-click)
+  3. Click "Health" link - should navigate to health.html
+  4. All styles should work perfectly
+  5. Ready to deploy!
+
+
+====================================================================
+  DEPLOYMENT DESTINATIONS
+====================================================================
+
+Upload your clean folder to any of these (all free):
+
+  • Netlify (netlify.com) - Easiest drag & drop
+  • GitHub Pages - Free hosting with Git
+  • Vercel (vercel.com) - Fast deployment
+  • Cloudflare Pages - Global CDN
+  • Surge (surge.sh) - Simple CLI
+  • Neocities - Classic free hosting
+
+No build process needed - just upload and go!
+
+
+====================================================================
+
+Need help? See DEPLOYMENT.md for detailed deployment guide.
+
+====================================================================
